@@ -1,0 +1,11 @@
+---
+// Lesson Page - 关卡学习页面
+import Layout from '../../layouts/Layout.astro';
+import LessonPage from '../../components/Pages/LessonPage';
+
+export const prerender = false;
+---
+
+<Layout title="学习关卡 - GameCode Lab">
+    <LessonPage client:load />
+</Layout>
